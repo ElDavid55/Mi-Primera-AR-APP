@@ -82,7 +82,7 @@ while True:
 
 ## Imagen
 
-![imagen](imangensita.png)
+![imagen](imagensita.png)
 
 ---
 
